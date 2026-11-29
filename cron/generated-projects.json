@@ -1,42 +1,57 @@
 {
-  "generatedAt": "2026-11-28T08:43:00.039164+00:00",
+  "generatedAt": "2026-11-29T08:22:26.883191+00:00",
   "projects": [
     {
-      "id": "P2026001",
-      "title": "中小电商售后知识库RAG智能问答全栈落地项目",
-      "company": "企智云服（国内垂直SaaS新锐企业）",
-      "role": "全栈开发实战实习生",
-      "stack": "Vue3+Vite5+ElementPlus、Python3.12+FastAPI、LangChain0.3、Qwen2.5-7B开源大模型本地部署、Chroma向量数据库、Docker Compose、阿里云OSS",
-      "summary": "从0到1搭建面向100人规模中小电商的售后知识库RAG系统，实现售后文档批量上传、语义分片检索、低幻觉精准问答、回答来源溯源展示全链路能力，交付可直接上线的最小可用版本，无需依赖付费大模型API",
-      "background": "企智云服2026年Q1承接了120家服饰类中小电商的售后SaaS升级需求，目标替代原有人工客服翻纸质手册回复用户的低效模式，要求单客部署成本控制在50元以内，团队人手不足需要实习生参与核心版本落地",
-      "duration": "4周，每周投入10小时",
-      "difficulty": 2.5,
+      "id": "PROJ-2026-001",
+      "title": "中小微企业内部知识库轻量化RAG问答全栈落地项目",
+      "company": "云智办公SaaS科技有限公司",
+      "role": "AI应用全栈开发实习生",
+      "stack": [
+        "Python 3.12",
+        "FastAPI 0.115",
+        "LangChain 0.3",
+        "通义千问Qwen2.5-7B",
+        "Vue3.5",
+        "Milvus 2.4",
+        "Docker 27"
+      ],
+      "summary": "实现一套可快速接入企业分散的飞书文档、客服工单、线下培训资料的智能问答系统，替代传统关键词搜索模式，将员工查找内部信息的平均耗时从12分钟压缩到30秒以内，支持权限管控、引用溯源、对话多轮记忆功能。",
+      "background": "2026年国内80%的中小微企业尚未部署内部智能知识库，零散资料散落在不同办公系统中，新员工培训、客服响应、产品问题排查的人力成本居高不下，轻量化低成本RAG方案是当前企业采购的刚需级产品。",
+      "duration": "4周",
+      "difficulty": 2.4,
       "category": "RAG+全栈开发",
       "skills": [
-        "SK001 Vue3组合式API业务开发",
-        "SK002 FastAPI高性能接口封装",
-        "SK003 向量数据库基础增删改查操作",
-        "SK004 RAG检索增强核心逻辑调优",
-        "SK005 轻量服务Docker容器化部署"
+        "SKILL-RAG-001",
+        "SKILL-FASTAPI-002",
+        "SKILL-VUE3-003",
+        "SKILL-MILVUS-004",
+        "SKILL-DOCKER-005"
       ]
     },
     {
-      "id": "P2026002",
-      "title": "短视频运营数据智能分析Agent平台前端工程化项目",
-      "company": "短视科技（国内头部中视频内容平台）",
-      "role": "前端工程化&AI应用开发实习生",
-      "stack": "React19+Next.js15+TailwindCSS4、Monorepo+Turborepo、字节豆包AgentKit、ECharts5.5、Vitest单元测试、Playwright自动化测试、GitHub Actions CI/CD",
-      "summary": "基于Monorepo架构搭建可复用的运营数据智能分析Agent平台，支持运营人员用自然语言直接生成多维度流量可视化报表、自动输出账号增长诊断报告，同步完成公共组件库封装、工程化规范落地、自动化流水线配置，支撑全公司2000+运营人员日常使用",
-      "background": "短视科技2026年运营团队原工作流程需要跨6个后台导出数据手动做报表，单份周度报告耗时超过2小时，业务侧强烈要求前端团队落地低代码+AI Agent的自助分析平台，要求代码复用率达到70%以上，迭代发布周期缩短到1天",
-      "duration": "5周，每周投入12小时",
-      "difficulty": 2.8,
-      "category": "AI Agent+前端工程化+数据可视化",
+      "id": "PROJ-2026-002",
+      "title": "前端工程化驱动的运营数据自助分析Agent平台项目",
+      "company": "星斗本地生活服务平台",
+      "role": "前端工程化&智能应用开发工程师",
+      "stack": [
+        "Vite 7.0",
+        "React 19",
+        "TailwindCSS 4.0",
+        "LLM Function Call",
+        "Monorepo",
+        "ECharts 6.0"
+      ],
+      "summary": "基于前端工程化的低代码组件封装体系，搭建运营人员零代码即可使用的智能数据Agent平台，用户通过自然语言描述需求，系统自动生成对应数据看板、完成指标异动归因、输出运营优化建议，将传统需求排期从3天缩短到1分钟。",
+      "background": "2026年互联网平台运营侧临时数据看板需求占前端数据团队工作量的60%，前端工程化+Agent的自助式数据平台是企业降本增效的核心落地场景，既要求扎实的前端工程化能力，也要求掌握大模型函数调用的基础逻辑。",
+      "duration": "3.5周",
+      "difficulty": 2.7,
+      "category": "前端工程化+Agent+数据可视化",
       "skills": [
-        "SK006 React19并发特性业务开发",
-        "SK007 Monorepo大型前端架构搭建",
-        "SK008 AI Agent工具调用逻辑对接",
-        "SK009 ECharts自定义可视化组件封装",
-        "SK010 前端自动化测试&CI/CD流水线配置"
+        "SKILL-VITE7-006",
+        "SKILL-REACT19-007",
+        "SKILL-AGENT-FUNCCALL-008",
+        "SKILL-MONOREPO-009",
+        "SKILL-ECHARTS6-010"
       ]
     }
   ]
