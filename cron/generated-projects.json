@@ -1,57 +1,60 @@
 {
-  "generatedAt": "2026-11-29T08:22:26.883191+00:00",
+  "generatedAt": "2026-11-30T09:32:16.720950+00:00",
   "projects": [
     {
       "id": "PROJ-2026-001",
-      "title": "中小微企业内部知识库轻量化RAG问答全栈落地项目",
-      "company": "云智办公SaaS科技有限公司",
-      "role": "AI应用全栈开发实习生",
+      "title": "高校学科知识库智能问答助手全栈开发项目",
+      "company": "猿辅导教育科技 教研AI技术部",
+      "role": "初级AI全栈开发实习生",
       "stack": [
-        "Python 3.12",
+        "React 19",
+        "Tailwind CSS v4",
+        "Vite 6",
         "FastAPI 0.115",
         "LangChain 0.3",
-        "通义千问Qwen2.5-7B",
-        "Vue3.5",
-        "Milvus 2.4",
-        "Docker 27"
+        "Qwen2.5-7B",
+        "Chroma 向量数据库",
+        "阿里云Serverless函数计算",
+        "GitHub Actions"
       ],
-      "summary": "实现一套可快速接入企业分散的飞书文档、客服工单、线下培训资料的智能问答系统，替代传统关键词搜索模式，将员工查找内部信息的平均耗时从12分钟压缩到30秒以内，支持权限管控、引用溯源、对话多轮记忆功能。",
-      "background": "2026年国内80%的中小微企业尚未部署内部智能知识库，零散资料散落在不同办公系统中，新员工培训、客服响应、产品问题排查的人力成本居高不下，轻量化低成本RAG方案是当前企业采购的刚需级产品。",
-      "duration": "4周",
-      "difficulty": 2.4,
-      "category": "RAG+全栈开发",
+      "summary": "从0到1落地面向高校专业课的轻量化RAG智能问答系统，支持PDF/Markdown教研文档上传、向量分片、答案片段溯源、多轮上下文记忆，完成前端工程化构建优化、接口鉴权与生产级部署，最终输出可直接给学生使用的产品级站点。",
+      "background": "当前高校学生专业课复习资料分散、通用大模型答案准确率低且无来源依据，企业2026年对能独立完成轻量RAG落地的全栈开发人才需求暴涨62%，该项目完全匹配中小团队AI应用快速上线的实战要求。",
+      "duration": "4周（每周投入10小时）",
+      "difficulty": 2.7,
+      "category": "RAG+全栈融合方向",
       "skills": [
         "SKILL-RAG-001",
-        "SKILL-FASTAPI-002",
-        "SKILL-VUE3-003",
-        "SKILL-MILVUS-004",
-        "SKILL-DOCKER-005"
+        "SKILL-FE-012",
+        "SKILL-BE-007",
+        "SKILL-DEP-003",
+        "SKILL-ENG-019"
       ]
     },
     {
       "id": "PROJ-2026-002",
-      "title": "前端工程化驱动的运营数据自助分析Agent平台项目",
-      "company": "星斗本地生活服务平台",
-      "role": "前端工程化&智能应用开发工程师",
+      "title": "电商用户运营自动化Agent数据处理平台",
+      "company": "字节跳动电商 用户增长技术部",
+      "role": "初级AI数据开发实习生",
       "stack": [
-        "Vite 7.0",
-        "React 19",
-        "TailwindCSS 4.0",
-        "LLM Function Call",
-        "Monorepo",
-        "ECharts 6.0"
+        "Next.js 15 App Router",
+        "Pydantic 2",
+        "AutoGPT 0.6",
+        "Apache Doris 实时数仓",
+        "Metabase 2.5",
+        "字节豆包4.0 API",
+        "低代码拖拽组件库"
       ],
-      "summary": "基于前端工程化的低代码组件封装体系，搭建运营人员零代码即可使用的智能数据Agent平台，用户通过自然语言描述需求，系统自动生成对应数据看板、完成指标异动归因、输出运营优化建议，将传统需求排期从3天缩短到1分钟。",
-      "background": "2026年互联网平台运营侧临时数据看板需求占前端数据团队工作量的60%，前端工程化+Agent的自助式数据平台是企业降本增效的核心落地场景，既要求扎实的前端工程化能力，也要求掌握大模型函数调用的基础逻辑。",
-      "duration": "3.5周",
-      "difficulty": 2.7,
-      "category": "前端工程化+Agent+数据可视化",
+      "summary": "搭建可自主完成用户行为数据清洗、人群分群、运营策略自动生成、效果预估的自动化Agent平台，支持自定义任务流编排、异常任务自动重试、全流程操作日志溯源，输出可直接供运营团队使用的低代码数据工具。",
+      "background": "当前电商运营70%的重复性数据处理工作可通过Agent自动化完成，2026年互联网企业对兼具数据工程能力和Agent编排能力的复合型人才缺口超40万，项目完全贴合企业降本增效的核心业务诉求。",
+      "duration": "4.5周（每周投入11小时）",
+      "difficulty": 2.8,
+      "category": "Agent+数据工程方向",
       "skills": [
-        "SKILL-VITE7-006",
-        "SKILL-REACT19-007",
-        "SKILL-AGENT-FUNCCALL-008",
-        "SKILL-MONOREPO-009",
-        "SKILL-ECHARTS6-010"
+        "SKILL-AGENT-004",
+        "SKILL-DATA-018",
+        "SKILL-FE-017",
+        "SKILL-VIZ-009",
+        "SKILL-ETL-022"
       ]
     }
   ]
