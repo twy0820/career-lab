@@ -1,40 +1,58 @@
 {
-  "generatedAt": "2026-12-01T17:05:26.021470+00:00",
+  "generatedAt": "2026-12-02T22:27:38.796165+00:00",
   "projects": [
     {
       "id": "PROJ-2026-001",
-      "title": "高校应届生岗位适配RAG智能答疑系统开发",
-      "company": "校途科技（国内校园就业服务头部SaaS厂商）",
-      "role": "AI应用全栈开发实习生",
-      "stack": "Python3.12、LangChain0.3、Qwen2.5-7B、FastAPI、Vue3、Milvus向量数据库、Docker",
-      "summary": "完成对接全国2000+高校就业政策库、百万级校招岗位库的RAG智能答疑系统开发，实现应届生岗位匹配度测算、简历优化建议、落户政策答疑三大核心功能，解决原生大模型就业场景幻觉率超30%的行业痛点",
-      "background": "校途科技原有120人规模的人工就业咨询团队年服务成本超800万，大模型直接对接用户的错误答疑率达32%，急需落地低幻觉的RAG智能系统替代70%人工重复咨询工作",
-      "duration": "4周（24有效学习工时）",
-      "difficulty": 2.5,
+      "title": "高校学科知识库智能问答RAG系统开发",
+      "company": "智教云科技（国内高教数字化头部服务商）",
+      "role": "全栈AI应用开发实习生",
+      "stack": [
+        "Python3.12",
+        "LangChain0.3",
+        "Qwen2.5-7B",
+        "Milvus 2.4",
+        "Vue3+Vite5",
+        "FastAPI0.115",
+        "Docker Compose"
+      ],
+      "summary": "从零搭建面向高校师生的轻量化学科知识库问答系统，支持课件/真题/教学大纲自动分片解析、语义精准召回、多轮对话溯源引用、权限分级管理，解决传统校园文档检索低效的痛点",
+      "background": "2026年全国高校普遍推进智慧教学落地，大量非结构化教学资源散落在不同业务系统，师生检索资料平均耗时超15分钟，企业要求4周内完成可直接上线的试点版本，覆盖计算机学科12门核心课资源",
+      "duration": "4周",
+      "difficulty": 2.3,
       "category": "RAG+全栈开发",
       "skills": [
         "SKILL-RAG-001",
+        "SKILL-VECTOR-002",
         "SKILL-FE-003",
         "SKILL-BE-007",
-        "SKILL-LLM-012"
+        "SKILL-PROMPT-012"
       ]
     },
     {
       "id": "PROJ-2026-002",
-      "title": "中小商家自动化营销Agent数据运营平台搭建",
-      "company": "微店电商（国内中小商家SaaS服务头部企业）",
-      "role": "Agent+数据开发实习生",
-      "stack": "Python3.12、MetaGPT、Pandas、SparkSQL、ECharts、Dify、MySQL",
-      "summary": "搭建多角色Agent协同的自动化运营平台，自动拉取商家全渠道用户行为数据完成数仓建模，自动生成用户分层报表、精准营销方案、优惠券发放策略，把中小商家运营效率提升60%以上",
-      "background": "微店平台90%以上的个体商家没有专业数据运营能力，原有手动导出数据做报表的工作人均耗时超4小时/天，急需零代码自动化Agent工具降低商家运营门槛",
-      "duration": "5周（30有效学习工时）",
-      "difficulty": 3,
-      "category": "Agent+数据开发",
+      "title": "电商运营自助数据分析Agent平台迭代",
+      "company": "星选电商（年GMV超300亿的头部垂类电商平台）",
+      "role": "前端工程化+AI应用开发实习生",
+      "stack": [
+        "React19",
+        "Next.js15",
+        "OpenAI Agent Protocol v2",
+        "Ant Design 5.2",
+        "ECharts 5.5",
+        "pnpm Monorepo",
+        "LLM Function Call"
+      ],
+      "summary": "迭代企业内部运营数据自助分析平台，实现自然语言生成可视化报表、自动拉取数仓数据、输出运营决策建议、一键导出分析报告的全流程Agent能力，替代传统人工提数排期模式",
+      "background": "2026年大促周期内运营团队日均提交120+临时数据分析需求，数据团队排期平均等待时长超2天，企业要求5周内完成平台迭代，支撑80%以上常规运营分析需求自助完成",
+      "duration": "5周",
+      "difficulty": 2.7,
+      "category": "前端工程化+AI Agent",
       "skills": [
+        "SKILL-FE-017",
         "SKILL-AGENT-004",
-        "SKILL-DATA-009",
-        "SKILL-VIZ-002",
-        "SKILL-SAAS-006"
+        "SKILL-DATA-VIZ-009",
+        "SKILL-CICD-006",
+        "SKILL-LOWCODE-011"
       ]
     }
   ]
