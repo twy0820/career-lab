@@ -1,58 +1,40 @@
 {
-  "generatedAt": "2026-12-02T22:27:38.796165+00:00",
+  "generatedAt": "2026-12-04T01:48:17.098919+00:00",
   "projects": [
     {
-      "id": "PROJ-2026-001",
-      "title": "高校学科知识库智能问答RAG系统开发",
-      "company": "智教云科技（国内高教数字化头部服务商）",
-      "role": "全栈AI应用开发实习生",
-      "stack": [
-        "Python3.12",
-        "LangChain0.3",
-        "Qwen2.5-7B",
-        "Milvus 2.4",
-        "Vue3+Vite5",
-        "FastAPI0.115",
-        "Docker Compose"
-      ],
-      "summary": "从零搭建面向高校师生的轻量化学科知识库问答系统，支持课件/真题/教学大纲自动分片解析、语义精准召回、多轮对话溯源引用、权限分级管理，解决传统校园文档检索低效的痛点",
-      "background": "2026年全国高校普遍推进智慧教学落地，大量非结构化教学资源散落在不同业务系统，师生检索资料平均耗时超15分钟，企业要求4周内完成可直接上线的试点版本，覆盖计算机学科12门核心课资源",
+      "id": "P2026001",
+      "title": "中小商家私域运营RAG智能问答助手全栈开发项目",
+      "company": "微盟SaaS业务线模拟实战场景",
+      "role": "全栈开发实习生",
+      "stack": "Vue3 + Vite7 + RAGFlow v0.15 + 通义千问4-mini API + Express.js + MongoDB",
+      "summary": "面向0基础到中级开发者，从零搭建支持商家自定义上传运营话术、活动规则、售后政策文档的RAG问答系统，实现客服新人零门槛检索私域知识库，替代传统人工翻文档的低效模式，最终产出可直接部署上线的商用级最小可用产品",
+      "background": "2026年国内千万级中小餐饮、零售商家私域运营需求爆发，70%以上商家的运营话术分散在飞书文档、微信聊天记录、本地Word中，新客服培训周期长达2周，人工检索答案错误率超过30%，亟需低成本轻量化的知识库智能问答工具",
       "duration": "4周",
-      "difficulty": 2.3,
-      "category": "RAG+全栈开发",
+      "difficulty": 2.5,
+      "category": "RAG+全栈融合方向",
       "skills": [
-        "SKILL-RAG-001",
-        "SKILL-VECTOR-002",
-        "SKILL-FE-003",
-        "SKILL-BE-007",
-        "SKILL-PROMPT-012"
+        "SK-RAG-001",
+        "SK-FE-012",
+        "SK-BE-007",
+        "SK-DATA-003"
       ]
     },
     {
-      "id": "PROJ-2026-002",
-      "title": "电商运营自助数据分析Agent平台迭代",
-      "company": "星选电商（年GMV超300亿的头部垂类电商平台）",
-      "role": "前端工程化+AI应用开发实习生",
-      "stack": [
-        "React19",
-        "Next.js15",
-        "OpenAI Agent Protocol v2",
-        "Ant Design 5.2",
-        "ECharts 5.5",
-        "pnpm Monorepo",
-        "LLM Function Call"
-      ],
-      "summary": "迭代企业内部运营数据自助分析平台，实现自然语言生成可视化报表、自动拉取数仓数据、输出运营决策建议、一键导出分析报告的全流程Agent能力，替代传统人工提数排期模式",
-      "background": "2026年大促周期内运营团队日均提交120+临时数据分析需求，数据团队排期平均等待时长超2天，企业要求5周内完成平台迭代，支撑80%以上常规运营分析需求自助完成",
+      "id": "P2026002",
+      "title": "电商大促多Agent协同流量智能调度系统开发项目",
+      "company": "京东零售技术中台模拟实战场景",
+      "role": "数据+Agent应用开发实习生",
+      "stack": "LangGraph v1.2 + PySpark 3.6 + ClickHouse 25.3 + Apache Airflow 3.0 + React 19",
+      "summary": "面向中级开发者，搭建由流量监控Agent、异常告警Agent、资源调度Agent三个角色协同的大促流量实时处理系统，实现大促峰值流量自动削峰、云资源自动扩容、异常故障分钟级自愈，替代传统人工运维调度的高延迟模式",
+      "background": "2026年电商618、双11峰值流量突破每秒20亿次请求，传统人工运维调度响应时间超过15分钟，多次出现局部服务雪崩事故，行业普遍落地多Agent协同的自动化流量调度体系降本提效",
       "duration": "5周",
-      "difficulty": 2.7,
-      "category": "前端工程化+AI Agent",
+      "difficulty": 3,
+      "category": "Agent+大数据融合方向",
       "skills": [
-        "SKILL-FE-017",
-        "SKILL-AGENT-004",
-        "SKILL-DATA-VIZ-009",
-        "SKILL-CICD-006",
-        "SKILL-LOWCODE-011"
+        "SK-AGENT-002",
+        "SK-DATA-015",
+        "SK-DEV-OPS-009",
+        "SK-FE-017"
       ]
     }
   ]
