@@ -1,6 +1,356 @@
 {
-  "generatedAt": "2026-11-23T08:26:23.000651+00:00",
+  "generatedAt": "2026-12-07T09:14:37.455160+00:00",
   "projects": [
+    {
+      "id": "p75",
+      "title": "本地生活商家轻量化RAG智能客服搭建",
+      "company": "美团到店事业部",
+      "role": "AI应用全栈开发实习生",
+      "stack": [
+        "FastAPI",
+        "Vue3",
+        "ChromaDB",
+        "Qwen2-7B-Instruct",
+        "Docker"
+      ],
+      "summary": "面向中小餐饮商家零代码搭建专属知识库智能客服，自动回复用户到店优惠、预约规则、菜品信息等高频咨询，降低人工客服成本30%以上",
+      "background": "2026年本地生活商家AI工具渗透率不足20%，大量中小商家无能力搭建自定义智能客服，需求缺口极大",
+      "duration": "7天",
+      "difficulty": 1,
+      "category": "RAG应用开发",
+      "skills": [
+        "python",
+        "fastapi",
+        "vue",
+        "vector",
+        "llm",
+        "git",
+        "docker"
+      ],
+      "phases": [
+        {
+          "id": "phase1",
+          "name": "开发环境与基础依赖部署",
+          "goal": "完成所有组件的本地镜像打包与运行验证",
+          "prep": [
+            "提前安装Docker Desktop与Python3.10环境"
+          ],
+          "knowledge": [
+            "Docker基础操作、Python虚拟环境配置"
+          ],
+          "deliverables": [
+            "可一键启动的docker-compose配置文件"
+          ],
+          "tickets": [
+            {
+              "id": "t1",
+              "title": "编写Qwen2-7B本地推理服务Dockerfile",
+              "kind": "开发",
+              "priority": "P0",
+              "context": "基于llama.cpp封装轻量推理接口",
+              "acceptance": [
+                "输入prompt可返回正常推理结果"
+              ],
+              "xp": 50
+            },
+            {
+              "id": "t2",
+              "title": "初始化FastAPI后端项目框架",
+              "kind": "开发",
+              "priority": "P0",
+              "context": "配置全局异常处理与跨域支持",
+              "acceptance": [
+                "基础健康检查接口返回200"
+              ],
+              "xp": 30
+            }
+          ]
+        },
+        {
+          "id": "phase2",
+          "name": "知识库上传与向量检索模块开发",
+          "goal": "支持商家上传Word/Excel格式的门店规则文档，自动向量化入库",
+          "prep": [
+            "提前熟悉ChromaDB基础API"
+          ],
+          "knowledge": [
+            "文本分块算法、Embedding模型调用"
+          ],
+          "deliverables": [
+            "文档上传解析接口、向量检索接口"
+          ],
+          "tickets": [
+            {
+              "id": "t3",
+              "title": "实现文档自动分块与向量化逻辑",
+              "kind": "开发",
+              "priority": "P0",
+              "context": "采用语义分块策略避免信息截断",
+              "acceptance": [
+                "100页商家规则文档可10秒内完成入库"
+              ],
+              "xp": 100
+            }
+          ]
+        },
+        {
+          "id": "phase3",
+          "name": "RAG对话链路与前端页面开发",
+          "goal": "实现带引用溯源的对话交互界面，用户提问可返回关联知识库片段",
+          "prep": [
+            "提前熟悉Vue3基础语法"
+          ],
+          "knowledge": [
+            "RAG Prompt工程、流式响应渲染"
+          ],
+          "deliverables": [
+            "完整对话页面、流式对话接口"
+          ],
+          "tickets": [
+            {
+              "id": "t4",
+              "title": "开发前端对话交互页面",
+              "kind": "开发",
+              "priority": "P0",
+              "context": "支持流式打字效果与溯源卡片展示",
+              "acceptance": [
+                "用户提问后3秒内返回首字响应"
+              ],
+              "xp": 120
+            }
+          ]
+        }
+      ],
+      "fresh": true
+    },
+    {
+      "id": "p76",
+      "title": "云原生多模态Agent任务编排轻量平台",
+      "company": "阿里云云原生应用平台团队",
+      "role": "AI Infra后端开发工程师",
+      "stack": [
+        "Go",
+        "K8s",
+        "Milvus",
+        "LangGraph",
+        "vLLM",
+        "Istio"
+      ],
+      "summary": "实现可一键调度多模态模型工具、自动编排复杂任务流的Agent运行平台，支持百万级Agent实例的弹性扩缩容，降低企业Agent开发门槛60%",
+      "background": "2026年企业级Agent落地普遍面临资源调度混乱、任务流难编排、扩缩容效率低的痛点，云原生Agent编排成为行业刚需",
+      "duration": "21天",
+      "difficulty": 3,
+      "category": "AI Infra+云原生",
+      "skills": [
+        "go",
+        "linux",
+        "docker",
+        "dist",
+        "llm",
+        "dl",
+        "deploy",
+        "vector",
+        "git"
+      ],
+      "phases": [
+        {
+          "id": "phase1",
+          "name": "K8s基础运行底座搭建",
+          "goal": "完成K8s集群的Agent运行资源池配置与权限管控",
+          "prep": [
+            "提前熟悉K8s核心资源概念"
+          ],
+          "knowledge": [
+            "K8s Operator开发、资源配额管理"
+          ],
+          "deliverables": [
+            "自定义Agent CRD定义与基础控制器"
+          ],
+          "tickets": [
+            {
+              "id": "t1",
+              "title": "编写Agent自定义资源CRD",
+              "kind": "开发",
+              "priority": "P0",
+              "context": "定义Agent实例的镜像、资源配额、挂载存储等字段",
+              "acceptance": [
+                "可通过kubectl创建自定义Agent资源"
+              ],
+              "xp": 100
+            }
+          ]
+        },
+        {
+          "id": "phase2",
+          "name": "多模态工具注册与任务编排引擎开发",
+          "goal": "支持文本生成、OCR、文生图等多模态工具的动态注册，可视化拖拽生成任务流",
+          "prep": [
+            "提前学习LangGraph任务流定义规范"
+          ],
+          "knowledge": [
+            "DAG任务调度、多模态工具接口适配"
+          ],
+          "deliverables": [
+            "工具注册中心、DAG任务解析引擎"
+          ],
+          "tickets": [
+            {
+              "id": "t2",
+              "title": "实现多模态工具自动注册与发现逻辑",
+              "kind": "开发",
+              "priority": "P0",
+              "context": "支持工具元数据自动拉取与接口测试",
+              "acceptance": [
+                "新增文生图工具无需重启服务即可被调度"
+              ],
+              "xp": 180
+            }
+          ]
+        },
+        {
+          "id": "phase3",
+          "name": "弹性调度与可观测体系搭建",
+          "goal": "实现基于任务队列长度的Agent实例自动扩缩容，全链路调用可监控",
+          "prep": [
+            "提前熟悉Prometheus监控体系"
+          ],
+          "knowledge": [
+            "水平扩缩容算法、链路追踪技术"
+          ],
+          "deliverables": [
+            "HPA自定义扩缩容规则、全链路监控大盘"
+          ],
+          "tickets": [
+            {
+              "id": "t3",
+              "title": "开发基于任务队列负载的自定义扩缩容控制器",
+              "kind": "开发",
+              "priority": "P0",
+              "context": "队列长度超过100时自动扩容Agent实例",
+              "acceptance": [
+                "峰值场景下10秒内完成100个实例扩容"
+              ],
+              "xp": 220
+            }
+          ]
+        }
+      ],
+      "fresh": true
+    },
+    {
+      "id": "p77",
+      "title": "实时多模态用户行为数据湖ETL流水线构建",
+      "company": "字节跳动数据平台部",
+      "role": "数据工程高级开发工程师",
+      "stack": [
+        "Flink",
+        "Iceberg",
+        "ClickHouse",
+        "Redis",
+        "Iceberg",
+        "MinIO"
+      ],
+      "summary": "搭建支持用户点击、图文上传、视频观看等多模态行为数据的实时入湖流水线，实现分钟级数据可用性，支撑个性化推荐实时特征计算需求",
+      "background": "2026年短视频平台多模态用户行为数据占比超过60%，传统离线数仓T+1的延迟完全无法满足实时业务需求，实时多模态数据湖成为核心基建",
+      "duration": "30天",
+      "difficulty": 4,
+      "category": "数据工程",
+      "skills": [
+        "java",
+        "sql",
+        "redis",
+        "linux",
+        "docker",
+        "ds",
+        "ml",
+        "git",
+        "deploy"
+      ],
+      "phases": [
+        {
+          "id": "phase1",
+          "name": "多模态数据湖底座搭建",
+          "goal": "完成Iceberg数据湖的分层存储架构配置，结构化行为数据、非结构化音视频元数据分层存储",
+          "prep": [
+            "提前熟悉Iceberg核心表特性"
+          ],
+          "knowledge": [
+            "对象存储配置、数据湖分层设计规范"
+          ],
+          "deliverables": [
+            "冷热分层的多模态数据湖存储架构"
+          ],
+          "tickets": [
+            {
+              "id": "t1",
+              "title": "配置Iceberg多租户表权限与冷热分层策略",
+              "kind": "开发",
+              "priority": "P0",
+              "context": "30天以内热数据存SSD，超过30天冷数据归档到对象存储",
+              "acceptance": [
+                "查询冷数据自动拉取到热层，访问延迟小于500ms"
+              ],
+              "xp": 150
+            }
+          ]
+        },
+        {
+          "id": "phase2",
+          "name": "Flink实时ETL流水线开发",
+          "goal": "实现多模态行为数据的实时清洗、去重、关联，秒级写入数据湖",
+          "prep": [
+            "提前熟悉Flink状态后端配置"
+          ],
+          "knowledge": [
+            "Flink水印机制、双流关联算法"
+          ],
+          "deliverables": [
+            "端到端 exactly-once 的实时ETL作业"
+          ],
+          "tickets": [
+            {
+              "id": "t2",
+              "title": "开发多模态行为数据实时清洗关联作业",
+              "kind": "开发",
+              "priority": "P0",
+              "context": "关联用户属性、设备属性生成宽表写入Iceberg",
+              "acceptance": [
+                "数据从埋点上报到写入数据湖延迟小于10秒"
+              ],
+              "xp": 300
+            }
+          ]
+        },
+        {
+          "id": "phase3",
+          "name": "实时查询服务与质量校验体系搭建",
+          "goal": "支撑实时特征秒级查询，全链路数据一致性校验准确率100%",
+          "prep": [
+            "提前熟悉ClickHouse物化视图特性"
+          ],
+          "knowledge": [
+            "实时多维分析、数据质量校验规则引擎"
+          ],
+          "deliverables": [
+            "实时查询接口、自动化数据质量校验平台"
+          ],
+          "tickets": [
+            {
+              "id": "t3",
+              "title": "实现多维度实时行为指标查询接口",
+              "kind": "开发",
+              "priority": "P0",
+              "context": "支持亿级数据下多维度聚合查询响应小于200ms",
+              "acceptance": [
+                "10亿条行为数据下UV统计查询耗时低于150ms"
+              ],
+              "xp": 350
+            }
+          ]
+        }
+      ],
+      "fresh": true
+    },
     {
       "id": "p72",
       "title": "中小商家轻量RAG智能客服快速搭建项目",
@@ -136,8 +486,7 @@
             }
           ]
         }
-      ],
-      "fresh": true
+      ]
     },
     {
       "id": "p73",
@@ -293,8 +642,7 @@
             }
           ]
         }
-      ],
-      "fresh": true
+      ]
     },
     {
       "id": "p74",
@@ -463,8 +811,7 @@
             }
           ]
         }
-      ],
-      "fresh": true
+      ]
     },
     {
       "id": "p69",
@@ -2970,6 +3317,66 @@
   ],
   "contests": [
     {
+      "id": "a47",
+      "name": "2026 全民RAG轻量化落地挑战赛",
+      "host": "阿里云天池+通义千问团队",
+      "category": "AI应用开发",
+      "level": "入门级",
+      "difficulty": 2,
+      "skills": [
+        "python",
+        "llm",
+        "vector",
+        "fastapi",
+        "git"
+      ],
+      "regStart": "2026-06-18",
+      "regEnd": "2026-07-10",
+      "contestStart": "2026-07-15",
+      "contestEnd": "2026-07-22",
+      "tags": [
+        "RAG",
+        "轻量化部署",
+        "大模型应用"
+      ],
+      "summary": "面向所有在校学生与初级开发者，基于给定的10万份医疗科普文档搭建最高效的轻量化RAG问答系统，要求在消费级显卡上实现首字响应延迟低于1秒、问答准确率超过92%，优胜者可获得阿里云实习直通卡与万元现金奖励",
+      "registrationUrl": "https://tianchi.aliyun.com/competition/entrance/123456",
+      "officialUrl": "https://help.aliyun.com/zh/dashscope/rag-challenge-2026",
+      "recurring": false,
+      "fresh": true
+    },
+    {
+      "id": "a48",
+      "name": "KubeCon China 2026 多模态Agent云原生性能挑战赛",
+      "host": "CNCF中国区组委会+字节跳动云原生团队",
+      "category": "AI Infra竞赛",
+      "level": "进阶专业级",
+      "difficulty": 4,
+      "skills": [
+        "go",
+        "docker",
+        "dist",
+        "llm",
+        "deploy",
+        "linux",
+        "algo"
+      ],
+      "regStart": "2026-06-18",
+      "regEnd": "2026-08-01",
+      "contestStart": "2026-08-10",
+      "contestEnd": "2026-08-20",
+      "tags": [
+        "云原生",
+        "Agent编排",
+        "AI调度优化"
+      ],
+      "summary": "面向资深后端与AI Infra开发者，在限定的K8s集群资源下实现最高吞吐量的多模态Agent任务调度系统，要求单集群1000核CPU资源下每秒处理Agent任务数超过2000，任务成功率100%，优胜团队可获得CNCF年度峰会演讲名额与云资源大奖",
+      "registrationUrl": "https://kubeconchina2026.cncf.io/competitions/agent",
+      "officialUrl": "https://www.cncf.io/event/kubecon-cloudnativecon-china-2026/",
+      "recurring": false,
+      "fresh": true
+    },
+    {
       "id": "a45",
       "name": "2026全国大学生轻量Agent编排创新挑战赛",
       "host": "中国计算机学会CCF青年计算机工作委员会",
@@ -2996,8 +3403,7 @@
       "summary": "参赛选手基于官方提供的开源低代码Agent框架，在12小时限时开发周期内完成面向K12教育场景的智能助教Agent，要求支持自动答疑、作业批改、学情画像生成、个性化习题推荐四大核心功能，最终从功能完整性、响应准确率、资源消耗三个维度综合评分，优胜队伍可获得一线互联网公司AI岗位直通面试资格",
       "registrationUrl": "https://ccf-ai-contest.org/agent2026/register",
       "officialUrl": "https://ccf-ai-contest.org/agent2026",
-      "recurring": false,
-      "fresh": true
+      "recurring": false
     },
     {
       "id": "a46",
@@ -3028,8 +3434,7 @@
       "summary": "参赛团队在官方分配的限定云资源下，完成1亿条图文短视频多模态数据的清洗、特征提取、向量入库、高并发检索全链路构建，最终综合评估系统的检索QPS、Top1召回准确率、资源总成本三个指标进行排名，Top10队伍可获得阿里云数据工程岗位offer以及10万元现金奖励",
       "registrationUrl": "https://tianchi.aliyun.com/competition/entrance/108672/registration",
       "officialUrl": "https://tianchi.aliyun.com/competition/entrance/108672",
-      "recurring": false,
-      "fresh": true
+      "recurring": false
     },
     {
       "id": "a43",
