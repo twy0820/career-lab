@@ -1,56 +1,42 @@
 {
-  "generatedAt": "2026-12-12T15:24:54.885587+00:00",
+  "generatedAt": "2026-12-13T14:12:54.872349+00:00",
   "projects": [
     {
-      "id": "P2026001",
-      "title": "企业内部私有知识库RAG智能问答助手全栈开发",
-      "company": "云智企服（国内中型数字化服务厂商）",
+      "id": "PROJ-2026-001",
+      "title": "中小本地商家轻量化RAG智能客服SaaS平台开发",
+      "company": "美团到店事业群模拟实训组",
       "role": "全栈开发实习生",
-      "stack": [
-        "Vue3 + Vite",
-        "Node.js + Express",
-        "LangChain v0.3",
-        "Qwen2.5-7B-Instruct本地部署",
-        "Chroma向量数据库",
-        "Docker容器化"
-      ],
-      "summary": "模拟解决企业内部文档散落在OA、共享盘、飞书文档无法统一检索的痛点，开发带部门权限管控的私有RAG问答系统，实现文档自动分片、向量化检索、答案溯源，最终问答准确率达90%以上，支持千人级企业内部使用",
-      "background": "2026年国内80%以上中大型企业均有私有知识库落地需求，禁止核心经营数据外流到公有大模型，低成本轻量化RAG全栈方案是当下校招开发岗高频考察实战能力点",
-      "duration": "4周",
+      "stack": "React 19 + Tailwind CSS v4 + Node.js 22 + Llama 3.2 3B 开源模型 + Chroma 向量数据库 + 阿里云OSS",
+      "summary": "面向餐饮、零售类中小商家，实现支持一键上传门店规则/菜单/优惠信息自动生成专属知识库、C端用户实时对话答疑、商家后台对话数据看板的完整轻量SaaS产品，无需复杂大模型部署能力即可落地可用",
+      "background": "2026年线下中小商家人力成本同比上涨18%，72%的个体商家没有能力配置专职客服，市面现有智能客服产品定价过高且配置流程复杂，企业急需低门槛轻量化的RAG落地解决方案降低商家接入成本",
+      "duration": "4周（每周投入10小时）",
       "difficulty": 2.5,
-      "category": "RAG + 全栈开发",
+      "category": "RAG+全栈融合开发",
       "skills": [
-        "S001",
-        "S002",
-        "S003",
-        "S004",
-        "S005"
+        "SKILL-REACT19-BASIC",
+        "SKILL-RAG-IMPLEMENT",
+        "SKILL-VECTORDB-USAGE",
+        "SKILL-NODEJS-BACKEND",
+        "SKILL-FRONTEND-ENGINEERING"
       ]
     },
     {
-      "id": "P2026002",
-      "title": "多Agent协同电商用户运营数据分析平台开发",
-      "company": "星选电商（年GMV 20亿规模垂类电商平台）",
-      "role": "数据+Agent开发实习生",
-      "stack": [
-        "Python + FastAPI",
-        "Polars高性能数据处理",
-        "Dify Agent编排框架",
-        "ClickHouse实时数仓",
-        "ECharts5可视化",
-        "WeChaty消息推送"
-      ],
-      "summary": "搭建分工明确的多智能体集群：分别负责用户行为数据ETL、核心指标异动告警、自动生成可落地运营策略、周度报告自动推送，替代传统运营岗80%的重复报表统计工作",
-      "background": "2026年电商行业普遍降本增效，传统BI工具仅支持数据查询无法自动输出决策建议，轻量多Agent数据运营平台是当下数据岗、AI应用岗最核心的实战考核项目",
-      "duration": "5周",
+      "id": "PROJ-2026-002",
+      "title": "多Agent协同电商埋点数据自动分析报告系统搭建",
+      "company": "抖音电商数据中台模拟实训组",
+      "role": "数据+Agent应用开发实习生",
+      "stack": "Python 3.13 + Pydantic AI v2 + DuckDB + Streamlit + 字节跳动开源DataAgent SDK v2",
+      "summary": "搭建4个分工独立的协同Agent：数据清洗Agent自动校验埋点日志合法性、指标计算Agent自动生成UV/转化率/留存等核心业务指标、可视化Agent自动匹配最优图表类型、报告生成Agent自动输出可直接用于汇报的PPT格式分析报告，用户上传原始埋点CSV文件即可1分钟得到完整周度运营分析结果",
+      "background": "2026年电商行业68%的初级数据分析师重复性SQL编写、报表生成工作已经被Agent替代，企业急需掌握多Agent工作流编排能力的技术人员，降低数据团队80%的低价值重复劳动占比",
+      "duration": "3.5周（每周投入12小时）",
       "difficulty": 3,
-      "category": "Agent + 数据开发",
+      "category": "Agent+数据工程融合",
       "skills": [
-        "S006",
-        "S007",
-        "S008",
-        "S009",
-        "S010"
+        "SKILL-PYTHON-DATA-PROCESS",
+        "SKILL-MULTI-AGENT-ORCHESTRATE",
+        "SKILL-DUCKDB-OLAP",
+        "SKILL-AI-DATA-VIS",
+        "SKILL-STREAMLIT-APPLICATION"
       ]
     }
   ]
