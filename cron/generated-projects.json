@@ -1,42 +1,57 @@
 {
-  "generatedAt": "2026-12-13T14:12:54.872349+00:00",
+  "generatedAt": "2026-12-14T15:20:50.729013+00:00",
   "projects": [
     {
       "id": "PROJ-2026-001",
-      "title": "中小本地商家轻量化RAG智能客服SaaS平台开发",
-      "company": "美团到店事业群模拟实训组",
-      "role": "全栈开发实习生",
-      "stack": "React 19 + Tailwind CSS v4 + Node.js 22 + Llama 3.2 3B 开源模型 + Chroma 向量数据库 + 阿里云OSS",
-      "summary": "面向餐饮、零售类中小商家，实现支持一键上传门店规则/菜单/优惠信息自动生成专属知识库、C端用户实时对话答疑、商家后台对话数据看板的完整轻量SaaS产品，无需复杂大模型部署能力即可落地可用",
-      "background": "2026年线下中小商家人力成本同比上涨18%，72%的个体商家没有能力配置专职客服，市面现有智能客服产品定价过高且配置流程复杂，企业急需低门槛轻量化的RAG落地解决方案降低商家接入成本",
-      "duration": "4周（每周投入10小时）",
-      "difficulty": 2.5,
-      "category": "RAG+全栈融合开发",
+      "title": "高校就业指导RAG智能问答助手全栈开发项目",
+      "company": "智校云智慧校园科技有限公司",
+      "role": "全栈开发实习工程师",
+      "stack": [
+        "Vue3 + Vite5 + TypeScript",
+        "FastAPI 0.115",
+        "LangChain 0.3",
+        "Qwen2.5-7B",
+        "Milvus 2.4",
+        "Docker Compose"
+      ],
+      "summary": "模拟企业真实落地需求，从零搭建面向高校毕业生的就业政策检索、校招信息查询、简历优化指导的RAG智能问答系统，实现前端可视化交互界面、非结构化知识库上传管理、回答内容自动溯源引用、多轮对话记忆等核心功能，最终交付可直接上线的生产级最小可用版本。",
+      "background": "2026年全国高校毕业生规模突破1200万，传统线下就业咨询窗口人力缺口达70%，高校迫切需要低部署成本、回答合规可控的智能问答工具承接80%以上的常规咨询诉求，降低就业指导老师重复工作占比。",
+      "duration": "4周",
+      "difficulty": 2.6,
+      "category": "RAG + 全栈开发",
       "skills": [
-        "SKILL-REACT19-BASIC",
-        "SKILL-RAG-IMPLEMENT",
-        "SKILL-VECTORDB-USAGE",
-        "SKILL-NODEJS-BACKEND",
-        "SKILL-FRONTEND-ENGINEERING"
+        "SKILL-VUE3-001",
+        "SKILL-RAG核心原理-002",
+        "SKILL-LangChain应用开发-003",
+        "SKILL-向量数据库运维-004",
+        "SKILL-FastAPI接口开发-005"
       ]
     },
     {
       "id": "PROJ-2026-002",
-      "title": "多Agent协同电商埋点数据自动分析报告系统搭建",
-      "company": "抖音电商数据中台模拟实训组",
-      "role": "数据+Agent应用开发实习生",
-      "stack": "Python 3.13 + Pydantic AI v2 + DuckDB + Streamlit + 字节跳动开源DataAgent SDK v2",
-      "summary": "搭建4个分工独立的协同Agent：数据清洗Agent自动校验埋点日志合法性、指标计算Agent自动生成UV/转化率/留存等核心业务指标、可视化Agent自动匹配最优图表类型、报告生成Agent自动输出可直接用于汇报的PPT格式分析报告，用户上传原始埋点CSV文件即可1分钟得到完整周度运营分析结果",
-      "background": "2026年电商行业68%的初级数据分析师重复性SQL编写、报表生成工作已经被Agent替代，企业急需掌握多Agent工作流编排能力的技术人员，降低数据团队80%的低价值重复劳动占比",
-      "duration": "3.5周（每周投入12小时）",
-      "difficulty": 3,
-      "category": "Agent+数据工程融合",
+      "title": "电商618大促实时运营智能Agent看板研发项目",
+      "company": "抖趣直播电商平台",
+      "role": "前端工程化开发实习工程师",
+      "stack": [
+        "React19 + Next.js15",
+        "TailwindCSS4",
+        "ECharts5.5",
+        "pnpm Monorepo",
+        "Web Worker",
+        "Dify Agent编排",
+        "ClickHouse"
+      ],
+      "summary": "模拟电商大促峰值场景，搭建支持百万级秒级实时数据渲染、Agent自动生成运营异动分析报告、工程化全链路提效的运营决策看板，解决传统大促看板卡顿、数据解读门槛高的痛点，实现多团队组件共享、构建速度提升60%的工程化目标。",
+      "background": "2026年直播电商大促实时数据维度突破30个，峰值QPS超10万，传统运营看板存在页面卡顿、异常数据无法自动预警分析的问题，运营人员日均数据处理耗时超3小时，亟需带智能分析能力的新一代工程化看板提效。",
+      "duration": "3.5周",
+      "difficulty": 2.4,
+      "category": "前端工程化 + 数据智能Agent",
       "skills": [
-        "SKILL-PYTHON-DATA-PROCESS",
-        "SKILL-MULTI-AGENT-ORCHESTRATE",
-        "SKILL-DUCKDB-OLAP",
-        "SKILL-AI-DATA-VIS",
-        "SKILL-STREAMLIT-APPLICATION"
+        "SKILL-React19新特性开发-006",
+        "SKILL-Monorepo工程化实践-007",
+        "SKILL-大数据可视化开发-008",
+        "SKILL-Agent低代码编排-009",
+        "SKILL-前端性能优化-010"
       ]
     }
   ]
