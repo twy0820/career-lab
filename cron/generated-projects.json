@@ -1,40 +1,56 @@
 {
-  "generatedAt": "2026-12-17T06:55:29.766924+00:00",
+  "generatedAt": "2026-12-18T06:18:59.003000+00:00",
   "projects": [
     {
       "id": "PROJ-2026-001",
-      "title": "企业内部私有知识库智能问答RAG系统搭建",
-      "company": "企智云服（国内中型企业服务SaaS厂商）",
-      "role": "AI应用开发实习生",
-      "stack": "Python 3.11、LangChain 0.3、Milvus 2.4、FastAPI 0.115、React 18、PDFPlumber",
-      "summary": "从零实现支持多格式文档上传、语义分段检索、多轮上下文对话、权限分级管控的轻量化内部知识库系统，替代传统关键词搜索方案，将员工查资料平均耗时从15分钟压缩到1分钟以内",
-      "background": "企智云服内部沉淀了近10T产品手册、运维故障库、合规文档，分散在飞书、共享盘等多个位置，传统搜索匹配度不足40%，业务侧急需低门槛可快速落地的私有知识库解决方案",
-      "duration": "4周/32课时",
+      "title": "高校专业课私有知识库RAG智能问答系统落地项目",
+      "company": "智教云科技（国内头部智慧校园服务商）",
+      "role": "AI应用全栈开发实习生",
+      "stack": [
+        "Python 3.13",
+        "LangChain v0.3",
+        "Qwen3-7B",
+        "Milvus 2.5",
+        "React 19",
+        "TailwindCSS 4.0",
+        "Docker 28"
+      ],
+      "summary": "面向高校学生复习场景，从零完成课件PDF解析、向量知识库构建、RAG召回优化、前端交互页开发、轻量化云部署全流程，解决通用大模型答专业知识点准确率不足60%的痛点，最终实现专业课问答准确率提升至92%以上",
+      "background": "2026年全国超过70%的双一流高校启动智慧教学2.0改造，垂直领域私有大模型应用成为刚需，低门槛可落地的RAG开发能力是互联网教育、ToB科技企业校招核心考核点",
+      "duration": "4周，每周投入10小时",
       "difficulty": 2.5,
-      "category": "RAG+全栈开发",
+      "category": "RAG+轻全栈开发",
       "skills": [
         "SKILL-RAG-001",
-        "SKILL-FE-012",
-        "SKILL-BE-007",
-        "SKILL-VDB-003"
+        "SKILL-VECTORDB-007",
+        "SKILL-FULLSTACK-012",
+        "SKILL-LLM-FINETUNE-023"
       ]
     },
     {
       "id": "PROJ-2026-002",
-      "title": "电商用户评论自动分析Agent工作流平台",
-      "company": "星选电商（国内垂直类TOP10美妆电商平台）",
-      "role": "数据智能开发实习生",
-      "stack": "Python 3.11、LangGraph、Flink CDC、Vue3+Vite、ClickHouse 23.3、企业微信机器人API",
-      "summary": "实现可自主调度的多工具Agent，自动完成全平台用户评论采集、清洗、情感分类、热点问题聚类、周度舆情报告生成全流程，无需人工介入即可自动推送结果到运营团队",
-      "background": "星选电商运营团队每周需要处理12万+条来自抖音、淘宝、小红书的用户评论，人工统计分析耗时超过2人天，且漏检率高达30%，急需自动化Agent工作流降低人力成本",
-      "duration": "5周/40课时",
+      "title": "电商用户运营自主决策Agent数据平台搭建项目",
+      "company": "京东零售用户增长技术部",
+      "role": "数据智能前端开发实习生",
+      "stack": [
+        "Vue 3.5",
+        "Vite 6",
+        "TypeScript 5.7",
+        "ClickHouse 24.8",
+        "AutoGPT-2.0",
+        "DataEase v3",
+        "GitHub Actions CI/CD"
+      ],
+      "summary": "搭建支持Agent自主取数、自动分析用户行为、生成可落地运营策略的数据平台，同时完成前端组件库抽象、工程化自动化流水线配置，替代传统运营人员手动写SQL取数、做报表的重复劳动，运营分析效率提升70%",
+      "background": "2026年电商行业全面普及AI原生数据平台，同时前端工程化提效、Agent多工具调用能力已经成为中初级开发、数据分析师岗位的核心入职要求",
+      "duration": "5周，每周投入12小时",
       "difficulty": 3,
-      "category": "AI Agent+数据工程+前端工程化",
+      "category": "Agent+数据平台+前端工程化",
       "skills": [
-        "SKILL-AGENT-004",
-        "SKILL-DATA-018",
-        "SKILL-FE-017",
-        "SKILL-ANA-009"
+        "SKILL-AGENT-009",
+        "SKILL-DATA-ANALYSIS-018",
+        "SKILL-FE-ENGINEER-031",
+        "SKILL-OLAP-015"
       ]
     }
   ]
