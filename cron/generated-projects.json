@@ -1,56 +1,55 @@
 {
-  "generatedAt": "2026-12-18T06:18:59.003000+00:00",
+  "generatedAt": "2026-12-19T05:57:21.109899+00:00",
   "projects": [
     {
-      "id": "PROJ-2026-001",
-      "title": "高校专业课私有知识库RAG智能问答系统落地项目",
-      "company": "智教云科技（国内头部智慧校园服务商）",
-      "role": "AI应用全栈开发实习生",
+      "id": "proj-2026-001",
+      "title": "高校应届生就业政策智能问答RAG系统开发",
+      "company": "职桥科技（国内头部职教服务企业）",
+      "role": "AI全栈应用开发实习生",
       "stack": [
-        "Python 3.13",
+        "Python 3.12",
         "LangChain v0.3",
-        "Qwen3-7B",
-        "Milvus 2.5",
         "React 19",
-        "TailwindCSS 4.0",
-        "Docker 28"
+        "Milvus 2.5",
+        "字节豆包API 4.0",
+        "Vite 6.0",
+        "TailwindCSS 3.4"
       ],
-      "summary": "面向高校学生复习场景，从零完成课件PDF解析、向量知识库构建、RAG召回优化、前端交互页开发、轻量化云部署全流程，解决通用大模型答专业知识点准确率不足60%的痛点，最终实现专业课问答准确率提升至92%以上",
-      "background": "2026年全国超过70%的双一流高校启动智慧教学2.0改造，垂直领域私有大模型应用成为刚需，低门槛可落地的RAG开发能力是互联网教育、ToB科技企业校招核心考核点",
+      "summary": "从0到1搭建面向全国高校应届生的就业政策精准问答系统，解决传统搜索引擎政策信息零散、过时、匹配度低的痛点，支持政策溯源、多轮对话、区域政策定向筛选功能，最终上线给10万+学生用户试用",
+      "background": "职桥科技服务全国2000万高校应届毕业生，2025年用户调研显示78%的学生反馈查就业补贴、落户政策、校招规则时信息混淆，原有客服人力无法承接日均10万+的政策咨询量，因此需要落地轻量化RAG系统降本提效",
       "duration": "4周，每周投入10小时",
       "difficulty": 2.5,
-      "category": "RAG+轻全栈开发",
+      "category": "RAG+全栈开发",
       "skills": [
-        "SKILL-RAG-001",
-        "SKILL-VECTORDB-007",
-        "SKILL-FULLSTACK-012",
-        "SKILL-LLM-FINETUNE-023"
+        "skill-rag-001",
+        "skill-vector-db-003",
+        "skill-frontend-engineering-012",
+        "skill-llm-integration-007"
       ]
     },
     {
-      "id": "PROJ-2026-002",
-      "title": "电商用户运营自主决策Agent数据平台搭建项目",
-      "company": "京东零售用户增长技术部",
-      "role": "数据智能前端开发实习生",
+      "id": "proj-2026-002",
+      "title": "本地生活商家短视频投放智能运营Agent开发",
+      "company": "商脉数字（本地生活头部SaaS服务商）",
+      "role": "数据智能产品开发实习生",
       "stack": [
-        "Vue 3.5",
-        "Vite 6",
-        "TypeScript 5.7",
-        "ClickHouse 24.8",
-        "AutoGPT-2.0",
-        "DataEase v3",
-        "GitHub Actions CI/CD"
+        "Python 3.12",
+        "AutoGPT v0.6",
+        "Pandas 2.2",
+        "Streamlit 1.38",
+        "抖音开放平台SDK 2026版",
+        "多模态AIGC接口"
       ],
-      "summary": "搭建支持Agent自主取数、自动分析用户行为、生成可落地运营策略的数据平台，同时完成前端组件库抽象、工程化自动化流水线配置，替代传统运营人员手动写SQL取数、做报表的重复劳动，运营分析效率提升70%",
-      "background": "2026年电商行业全面普及AI原生数据平台，同时前端工程化提效、Agent多工具调用能力已经成为中初级开发、数据分析师岗位的核心入职要求",
+      "summary": "开发可自主运行的短视频投放运营Agent，自动完成投放数据每日复盘、异常流量预警、投放策略自动调优、短视频文案自动生成全流程，替代运营人员80%的重复手动操作",
+      "background": "商脉数字服务12万+本地餐饮、到店娱乐中小商家，此前运营团队每人日均需要花3小时手动导出多平台投放数据做报表、调整出价，人效极低，2026年企业急需落地轻量化Agent工具降低人力成本",
       "duration": "5周，每周投入12小时",
       "difficulty": 3,
-      "category": "Agent+数据平台+前端工程化",
+      "category": "AI Agent+数据工程",
       "skills": [
-        "SKILL-AGENT-009",
-        "SKILL-DATA-ANALYSIS-018",
-        "SKILL-FE-ENGINEER-031",
-        "SKILL-OLAP-015"
+        "skill-agent-dev-002",
+        "skill-data-analysis-009",
+        "skill-api-orchestration-014",
+        "skill-automation-workflow-005"
       ]
     }
   ]
