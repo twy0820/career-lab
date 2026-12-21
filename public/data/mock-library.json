@@ -1,6 +1,454 @@
 {
-  "generatedAt": "2026-12-07T09:14:37.455160+00:00",
+  "generatedAt": "2026-12-21T06:39:33.528770+00:00",
   "projects": [
+    {
+      "id": "p78",
+      "title": "中小电商运营知识库轻量化RAG系统搭建",
+      "company": "邻客电商运营服务部",
+      "role": "AI应用开发实习生",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Ollama",
+        "ChromaDB",
+        "Vue3"
+      ],
+      "summary": "面向电商运营场景，将分散的商品规则、客服SOP、活动政策文档统一结构化，搭建无需高额GPU资源的轻量化RAG问答系统，将运营人员查资料的平均耗时从15分钟降低到10秒以内",
+      "background": "2026年大量中小电商团队的非结构化运营资料散落在飞书文档、本地Excel、PPT中，新人培训成本高，规则查询错漏率超过20%，企业迫切需要低成本快速落地的知识库工具，无需复杂运维即可上线",
+      "duration": "2周",
+      "difficulty": 2,
+      "category": "AI应用开发",
+      "skills": [
+        "python",
+        "fastapi",
+        "llm",
+        "vector",
+        "vue",
+        "docker",
+        "git"
+      ],
+      "phases": [
+        {
+          "id": "p78-1",
+          "name": "基础环境与依赖搭建",
+          "goal": "完成本地开发环境、向量数据库、开源大模型的部署调试，跑通最小Demo",
+          "prep": [
+            "提前安装Python3.11+、Docker桌面版",
+            "提前浏览LangChain官方入门文档"
+          ],
+          "knowledge": [
+            "向量数据库基础原理",
+            "RAG基础链路架构",
+            "开源小模型部署方法"
+          ],
+          "deliverables": [
+            "环境一键初始化Shell脚本",
+            "可正常返回结果的最小问答Demo"
+          ],
+          "tickets": [
+            {
+              "id": "p78-t1",
+              "title": "完成ChromaDB向量库Docker部署",
+              "kind": "开发",
+              "priority": "P0",
+              "context": "要求配置持久化存储端口映射到9000",
+              "acceptance": [
+                "可正常写入、查询向量数据"
+              ],
+              "xp": 50
+            },
+            {
+              "id": "p78-t2",
+              "title": "完成Qwen2-7B-Instruct本地部署",
+              "kind": "开发",
+              "priority": "P0",
+              "context": "通过Ollama完成部署，要求16G显存即可运行",
+              "acceptance": [
+                "接口调用返回正常文本结果"
+              ],
+              "xp": 60
+            }
+          ]
+        },
+        {
+          "id": "p78-2",
+          "name": "RAG核心链路开发",
+          "goal": "实现文档解析、切片、召回、重排、生成全链路逻辑",
+          "prep": [
+            "提前了解文本分块的常见策略"
+          ],
+          "knowledge": [
+            "非结构化文档解析方法",
+            "语义召回优化技巧",
+            "Prompt工程基础"
+          ],
+          "deliverables": [
+            "RAG核心服务接口文档",
+            "准确率超过90%的问答测试报告"
+          ],
+          "tickets": [
+            {
+              "id": "p78-t3",
+              "title": "开发PDF/Word/Markdown文档解析切片模块",
+              "kind": "开发",
+              "priority": "P0",
+              "context": "支持最大100M的文档上传解析",
+              "acceptance": [
+                "切片后的文本无乱码、无内容截断"
+              ],
+              "xp": 80
+            },
+            {
+              "id": "p78-t4",
+              "title": "实现召回增强与答案生成逻辑",
+              "kind": "开发",
+              "priority": "P0",
+              "context": "加入关键词召回+语义召回混合策略",
+              "acceptance": [
+                "测试集问答准确率≥90%"
+              ],
+              "xp": 100
+            }
+          ]
+        },
+        {
+          "id": "p78-3",
+          "name": "前端联调与生产部署",
+          "goal": "完成可视化前端开发，全服务打包为Docker Compose一键部署",
+          "prep": [
+            "提前熟悉Vue3基础语法"
+          ],
+          "knowledge": [
+            "前后端联调规范",
+            "容器化部署最佳实践"
+          ],
+          "deliverables": [
+            "可直接运行的完整RAG系统",
+            "使用操作手册"
+          ],
+          "tickets": [
+            {
+              "id": "p78-t5",
+              "title": "开发文档管理、问答交互前端页面",
+              "kind": "开发",
+              "priority": "P0",
+              "context": "支持文档上传、历史问答记录查看",
+              "acceptance": [
+                "所有接口联调通过页面交互流畅"
+              ],
+              "xp": 70
+            },
+            {
+              "id": "p78-t6",
+              "title": "编写Docker Compose编排文件实现一键启动",
+              "kind": "开发",
+              "priority": "P0",
+              "context": "所有服务无需额外配置即可运行",
+              "acceptance": [
+                "全新服务器执行docker-compose up即可启动全系统"
+              ],
+              "xp": 60
+            }
+          ]
+        }
+      ],
+      "fresh": true
+    },
+    {
+      "id": "p79",
+      "title": "工业园区多模态智能巡检Agent开发",
+      "company": "智联工业互联网科技有限公司",
+      "role": "全栈AI应用开发工程师",
+      "stack": [
+        "Go",
+        "React18",
+        "K8s",
+        "LangGraph",
+        "YOLOv8"
+      ],
+      "summary": "面向工业园区巡检场景，开发自主调度的多模态Agent，自动完成摄像头画面识别、传感器数据读取、异常工单生成、告警推送全流程，替代70%的人工巡检工作量",
+      "background": "2026年国内大量制造业园区仍采用人工每日巡检的模式，漏检率高、异常响应慢，每年因设备隐患导致的生产损失超过百亿，具备自主决策能力的多模态巡检Agent成为工业场景落地的刚需",
+      "duration": "4周",
+      "difficulty": 3,
+      "category": "多模态Agent+云原生开发",
+      "skills": [
+        "go",
+        "react",
+        "llm",
+        "dl",
+        "docker",
+        "dist",
+        "linux",
+        "git"
+      ],
+      "phases": [
+        {
+          "id": "p79-1",
+          "name": "云原生基础底座搭建",
+          "goal": "完成K3s轻量集群部署、Agent运行环境配置",
+          "prep": [
+            "提前了解K8s基础核心概念"
+          ],
+          "knowledge": [
+            "边缘集群部署方法",
+            "Agent运行资源隔离策略"
+          ],
+          "deliverables": [
+            "可用的3节点边缘K3s集群",
+            "基础监控面板"
+          ],
+          "tickets": [
+            {
+              "id": "p79-t1",
+              "title": "完成3节点K3s集群部署配置",
+              "kind": "开发",
+              "priority": "P0",
+              "context": "配置网络插件、存储类",
+              "acceptance": [
+                "集群节点全部Ready可正常调度Pod"
+              ],
+              "xp": 100
+            }
+          ]
+        },
+        {
+          "id": "p79-2",
+          "name": "多模态感知模块开发",
+          "goal": "实现摄像头画面异常识别、传感器时序数据异常检测能力",
+          "prep": [
+            "提前熟悉YOLOv8部署方法"
+          ],
+          "knowledge": [
+            "多模态模型推理优化",
+            "时序数据异常检测算法"
+          ],
+          "deliverables": [
+            "可识别20类工业异常的推理服务",
+            "时序异常检测模块"
+          ],
+          "tickets": [
+            {
+              "id": "p79-t2",
+              "title": "训练部署工业场景目标检测模型",
+              "kind": "开发",
+              "priority": "P0",
+              "context": "支持识别消防通道占用、设备冒烟、仪表盘数值异常等20类场景",
+              "acceptance": [
+                "测试集识别准确率≥95%"
+              ],
+              "xp": 120
+            }
+          ]
+        },
+        {
+          "id": "p79-3",
+          "name": "Agent调度核心逻辑开发",
+          "goal": "基于LangGraph实现巡检任务自主规划、工具调用、决策输出全流程",
+          "prep": [
+            "提前了解Agent工作流基础原理"
+          ],
+          "knowledge": [
+            "Agent状态机设计",
+            "工具调用编排方法"
+          ],
+          "deliverables": [
+            "巡检Agent核心服务",
+            "工具调用插件库"
+          ],
+          "tickets": [
+            {
+              "id": "p79-t3",
+              "title": "实现巡检Agent状态流转逻辑",
+              "kind": "开发",
+              "priority": "P0",
+              "context": "支持自动规划巡检路径、调用感知工具、生成异常工单",
+              "acceptance": [
+                "模拟100次巡检任务全部流程执行正确"
+              ],
+              "xp": 150
+            }
+          ]
+        },
+        {
+          "id": "p79-4",
+          "name": "管理后台开发与上线部署",
+          "goal": "完成巡检可视化后台开发，全服务部署到边缘集群上线运行",
+          "prep": [
+            "提前熟悉React18+Antd开发"
+          ],
+          "knowledge": [
+            "工业系统权限设计",
+            "边缘服务发布规范"
+          ],
+          "deliverables": [
+            "巡检可视化管理后台",
+            "生产部署上线的全系统"
+          ],
+          "tickets": [
+            {
+              "id": "p79-t4",
+              "title": "开发巡检数据可视化后台",
+              "kind": "开发",
+              "priority": "P0",
+              "context": "展示实时巡检进度、异常告警、历史工单",
+              "acceptance": [
+                "所有数据展示实时性误差小于5秒"
+              ],
+              "xp": 100
+            }
+          ]
+        }
+      ],
+      "fresh": true
+    },
+    {
+      "id": "p80",
+      "title": "短视频平台实时多模态数据湖基建开发",
+      "company": "抖视科技AI Infra部",
+      "role": "数据工程开发工程师",
+      "stack": [
+        "Java",
+        "Flink",
+        "Iceberg",
+        "Milvus",
+        "Alluxio"
+      ],
+      "summary": "搭建支持每秒10万级视频帧、音频、文本数据实时入湖的多模态数据湖系统，为上层多模态模型训练、内容审核、推荐场景提供统一数据服务，数据查询延迟降低到200ms以内",
+      "background": "2026年短视频平台日均产生超过10亿条多模态内容数据，传统的分场景存储架构存在数据孤岛严重、多模态关联查询慢、训练数据取数效率低等问题，统一的实时多模态数据湖成为头部内容平台AI基建的核心建设方向",
+      "duration": "6周",
+      "difficulty": 4,
+      "category": "数据工程+AI Infra",
+      "skills": [
+        "java",
+        "sql",
+        "redis",
+        "vector",
+        "linux",
+        "ds",
+        "deploy",
+        "dist",
+        "algo"
+      ],
+      "phases": [
+        {
+          "id": "p80-1",
+          "name": "数据湖基础底座搭建",
+          "goal": "完成Iceberg数据湖、对象存储、计算引擎集群部署",
+          "prep": [
+            "提前了解数据湖核心架构"
+          ],
+          "knowledge": [
+            "分布式存储原理",
+            "湖仓一体架构设计"
+          ],
+          "deliverables": [
+            "可运行的3节点数据湖集群",
+            "基础SQL查询服务"
+          ],
+          "tickets": [
+            {
+              "id": "p80-t1",
+              "title": "完成Iceberg+Hudi混合架构部署配置",
+              "kind": "开发",
+              "priority": "P0",
+              "context": "支持批量数据和实时数据统一写入",
+              "acceptance": [
+                "数据写入延迟小于1秒"
+              ],
+              "xp": 150
+            }
+          ]
+        },
+        {
+          "id": "p80-2",
+          "name": "实时流数据接入层开发",
+          "goal": "基于Flink开发每秒10万级多模态数据实时清洗、入湖链路",
+          "prep": [
+            "提前熟悉Flink核心API"
+          ],
+          "knowledge": [
+            "实时流处理优化",
+            "大流量数据去重策略"
+          ],
+          "deliverables": [
+            "实时数据接入服务",
+            "监控告警体系"
+          ],
+          "tickets": [
+            {
+              "id": "p80-t2",
+              "title": "开发多模态数据实时ETL链路",
+              "kind": "开发",
+              "priority": "P0",
+              "context": "支持视频帧特征、音频特征、文本元数据关联写入",
+              "acceptance": [
+                "峰值10万QPS下数据无丢失延迟小于2秒"
+              ],
+              "xp": 200
+            }
+          ]
+        },
+        {
+          "id": "p80-3",
+          "name": "向量检索加速层开发",
+          "goal": "对接Milvus向量数据库实现多模态特征的亚秒级检索",
+          "prep": [
+            "提前了解向量数据库分布式架构"
+          ],
+          "knowledge": [
+            "向量索引优化",
+            "多模态特征关联查询策略"
+          ],
+          "deliverables": [
+            "分布式向量检索集群",
+            "混合查询接口"
+          ],
+          "tickets": [
+            {
+              "id": "p80-t3",
+              "title": "实现结构化数据+向量数据联合查询引擎",
+              "kind": "开发",
+              "priority": "P0",
+              "context": "支持同时按标签筛选和向量相似度排序",
+              "acceptance": [
+                "亿级数据下查询平均延迟小于200ms"
+              ],
+              "xp": 200
+            }
+          ]
+        },
+        {
+          "id": "p80-4",
+          "name": "训练数据服务层开发",
+          "goal": "开发面向AI训练场景的高并发数据样本读取服务",
+          "prep": [
+            "提前了解大模型训练数据加载机制"
+          ],
+          "knowledge": [
+            "缓存加速策略",
+            "大规模样本采样算法"
+          ],
+          "deliverables": [
+            "训练数据样本服务",
+            "数据湖使用操作手册"
+          ],
+          "tickets": [
+            {
+              "id": "p80-t4",
+              "title": "基于Alluxio开发热点样本缓存加速服务",
+              "kind": "开发",
+              "priority": "P0",
+              "context": "缓存高频访问的训练样本",
+              "acceptance": [
+                "训练集群取数速度提升3倍以上"
+              ],
+              "xp": 150
+            }
+          ]
+        }
+      ],
+      "fresh": true
+    },
     {
       "id": "p75",
       "title": "本地生活商家轻量化RAG智能客服搭建",
@@ -120,8 +568,7 @@
             }
           ]
         }
-      ],
-      "fresh": true
+      ]
     },
     {
       "id": "p76",
@@ -234,8 +681,7 @@
             }
           ]
         }
-      ],
-      "fresh": true
+      ]
     },
     {
       "id": "p77",
@@ -348,8 +794,7 @@
             }
           ]
         }
-      ],
-      "fresh": true
+      ]
     },
     {
       "id": "p72",
@@ -3317,6 +3762,69 @@
   ],
   "contests": [
     {
+      "id": "a49",
+      "name": "2026 全国大学生轻量化RAG落地挑战赛",
+      "host": "阿里云天池 + 中国大模型应用生态联盟",
+      "category": "AI应用开发",
+      "level": "全国普通高等院校在读学生",
+      "difficulty": 3,
+      "skills": [
+        "python",
+        "llm",
+        "vector",
+        "algo",
+        "docker",
+        "review"
+      ],
+      "regStart": "2026-06-17",
+      "regEnd": "2026-07-10",
+      "contestStart": "2026-07-15",
+      "contestEnd": "2026-07-22",
+      "tags": [
+        "RAG优化",
+        "大模型落地",
+        "低资源部署",
+        "知识库问答"
+      ],
+      "summary": "要求参赛选手在8G显存限制下，实现针对100万篇公开行业文档的高准确率RAG问答系统，最终从问答准确率、显存占用、响应延迟三个维度综合评分，获胜队伍可获得阿里云实习直通卡和总计50万的奖金池奖励",
+      "registrationUrl": "https://tianchi.aliyun.com/competition/entrance/123456",
+      "officialUrl": "https://rag-challenge2026.com",
+      "recurring": false,
+      "fresh": true
+    },
+    {
+      "id": "a50",
+      "name": "2026 CNCF 云原生多模态Agent性能优化挑战赛",
+      "host": "CNCF中国社区 + 火山引擎云原生团队",
+      "category": "云原生+AI Infra",
+      "level": "全行业技术开发者",
+      "difficulty": 4,
+      "skills": [
+        "go",
+        "docker",
+        "dist",
+        "llm",
+        "dl",
+        "linux",
+        "deploy"
+      ],
+      "regStart": "2026-06-17",
+      "regEnd": "2026-07-20",
+      "contestStart": "2026-07-28",
+      "contestEnd": "2026-08-03",
+      "tags": [
+        "Agent调度优化",
+        "云原生推理",
+        "多模态部署",
+        "边缘计算"
+      ],
+      "summary": "要求参赛选手基于给定的K8s边缘集群环境，优化多模态Agent的调度、推理全链路性能，在1000个并发巡检Agent的场景下，将整体资源利用率提升到90%以上，任务平均完成延迟降低到1秒以内，获奖选手可直接获得CNCF开源社区贡献者名额和字节跳动AI Infra团队面试直通资格",
+      "registrationUrl": "https://volcengine.com/activity/agent-optimize-2026",
+      "officialUrl": "https://cncf-agent-challenge.cn",
+      "recurring": false,
+      "fresh": true
+    },
+    {
       "id": "a47",
       "name": "2026 全民RAG轻量化落地挑战赛",
       "host": "阿里云天池+通义千问团队",
@@ -3342,8 +3850,7 @@
       "summary": "面向所有在校学生与初级开发者，基于给定的10万份医疗科普文档搭建最高效的轻量化RAG问答系统，要求在消费级显卡上实现首字响应延迟低于1秒、问答准确率超过92%，优胜者可获得阿里云实习直通卡与万元现金奖励",
       "registrationUrl": "https://tianchi.aliyun.com/competition/entrance/123456",
       "officialUrl": "https://help.aliyun.com/zh/dashscope/rag-challenge-2026",
-      "recurring": false,
-      "fresh": true
+      "recurring": false
     },
     {
       "id": "a48",
@@ -3373,8 +3880,7 @@
       "summary": "面向资深后端与AI Infra开发者，在限定的K8s集群资源下实现最高吞吐量的多模态Agent任务调度系统，要求单集群1000核CPU资源下每秒处理Agent任务数超过2000，任务成功率100%，优胜团队可获得CNCF年度峰会演讲名额与云资源大奖",
       "registrationUrl": "https://kubeconchina2026.cncf.io/competitions/agent",
       "officialUrl": "https://www.cncf.io/event/kubecon-cloudnativecon-china-2026/",
-      "recurring": false,
-      "fresh": true
+      "recurring": false
     },
     {
       "id": "a45",
