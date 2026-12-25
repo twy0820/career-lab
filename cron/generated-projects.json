@@ -1,52 +1,58 @@
 {
-  "generatedAt": "2026-12-24T07:06:56.998673+00:00",
+  "generatedAt": "2026-12-25T07:28:28.452337+00:00",
   "projects": [
     {
-      "id": "proj-2026-001",
-      "title": "高校学科知识库智能问答助手全栈开发项目",
-      "company": "国内头部高教数字化服务商 智慧校园事业部",
-      "role": "初级全栈AI应用开发实习生",
+      "id": "PROJ-2026-001",
+      "title": "高校专业课智能答疑RAG系统全栈开发实战",
+      "company": "智学云教育科技（国内头部高校SaaS服务商）",
+      "role": "全栈开发实习生",
       "stack": [
-        "React 19 + Vite 6 + Tailwind CSS 4",
-        "Python 3.12 + LangChain 0.3",
-        "Qwen3-7B 开源大模型",
-        "ChromaDB 向量数据库",
-        "阿里云OSS 资源存储"
+        "Python 3.12",
+        "LangChain 0.3",
+        "Milvus 2.4",
+        "FastAPI 0.115",
+        "React 19",
+        "Next.js 15",
+        "TailwindCSS 4.0"
       ],
-      "summary": "从0搭建面向高校师生的轻量化RAG问答系统，支持教材课件上传解析、知识点溯源、多轮对话、学习路径推荐功能，解决传统关键词搜索无法精准定位学科知识点的痛点，项目最终可直接部署到高校院系投入试用。",
-      "background": "2026年国内90%以上本科院校已完成教学资源数字化沉淀，但海量电子教材、历年真题、课件资源的检索效率不足传统模式的30%，师生普遍存在找资料耗时长、知识点关联度低的问题，企业急需低成本快速落地的RAG解决方案填补市场缺口。",
-      "duration": "4周，每周投入10小时",
+      "summary": "模拟企业级高校内部答疑系统落地全流程，从教学文档结构化解析、私有知识库构建、检索增强生成逻辑开发，到前后端联调、权限管控模块实现，最终交付完全规避大模型幻觉的专业课专属答疑产品，可直接部署到高校教务场景使用。",
+      "background": "2026年国内高校普遍要求降低教务老师重复答疑负载，避免通用大模型输出错误专业知识点，需基于本校专属课件、历年真题、教案搭建内部私有智能答疑系统，覆盖20+核心专业课，支撑1万+在校生日常复习答疑需求。",
+      "duration": "4周",
       "difficulty": 2.5,
       "category": "RAG+全栈开发",
       "skills": [
-        "skill-r001",
-        "skill-f012",
-        "skill-d007",
-        "skill-b009"
+        "SKILL-RAG-001",
+        "SKILL-VECTORDB-002",
+        "SKILL-FASTAPI-003",
+        "SKILL-NEXTJS-004",
+        "SKILL-PRIVATEDEPLOY-005"
       ]
     },
     {
-      "id": "proj-2026-002",
-      "title": "企业内部组件库自动化迭代Agent工具开发项目",
-      "company": "国内头部电商平台 前端基础架构部",
-      "role": "前端工程化研发实习生",
+      "id": "PROJ-2026-002",
+      "title": "电商用户运营智能Agent管控平台前端工程化+数据看板实战",
+      "company": "橙选电商（亿级用户规模社区电商平台）",
+      "role": "前端工程化&数据开发实习生",
       "stack": [
-        "TypeScript 5.7",
-        "Vite 7 + pnpm 10 Monorepo架构",
-        "OpenAI o3-mini Agent SDK",
-        "Playwright E2E测试框架",
-        "GitHub Actions CI流水线"
+        "Vue 3.5",
+        "Vite 6",
+        "Biome 2.0",
+        "Monorepo",
+        "ECharts 5.5",
+        "Node.js 22",
+        "Agent Protocol 0.8"
       ],
-      "summary": "开发可自主运行的AI Agent工具，自动扫描企业内部组件库的用户反馈Issue，自主完成组件Bug修复代码生成、单元测试编写、文档同步更新、PR自动提交全流程，将组件库常规迭代的人力成本降低70%以上。",
-      "background": "2026年中大型互联网企业内部通用组件库的迭代需求年增速超200%，前端架构团队60%的人力都消耗在处理重复度极高的组件小Bug、文档补全、测试用例补充等事务上，基于Agent的工程化提效工具成为企业核心刚需。",
-      "duration": "5周，每周投入12小时",
-      "difficulty": 2.8,
-      "category": "AI Agent+前端工程化",
+      "summary": "面向电商运营侧搭建智能Agent低代码管控平台，完成Monorepo工程化基建、Agent任务可视化编排、运营效果实时数据看板三大核心模块开发，实现自动发券、用户分层触达、活动自动巡检等Agent能力的零代码配置，支撑运营人员无代码调度智能Agent完成日常工作。",
+      "background": "2026年电商行业普遍用智能Agent替代80%以上重复运营人工操作，原有零散的Agent脚本缺乏统一管控，运营人员无法直观查看Agent执行效果，急需搭建统一的前端管控平台，服务10万+平台运营人员使用。",
+      "duration": "5周",
+      "difficulty": 3,
+      "category": "Agent+前端工程化+数据可视化",
       "skills": [
-        "skill-a023",
-        "skill-f027",
-        "skill-t014",
-        "skill-g011"
+        "SKILL-AGENT-ORCHESTRATE-006",
+        "SKILL-FE-ENGINEERING-007",
+        "SKILL-DATAV-008",
+        "SKILL-MONOREPO-009",
+        "SKILL-LOWCODE-010"
       ]
     }
   ]
